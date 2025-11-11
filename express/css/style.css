@@ -1,0 +1,24 @@
+#band p.w3-justify {
+  text-align: left;
+  line-height: 1.8;
+  color: #333;
+}
+
+body {
+  background-color: #913381;
+}
+
+#tour .w3-container.w3-white {
+  min-height: 220px;
+}
+
+.w3-top .w3-bar {
+  letter-spacing: 2px;
+}
+
+.my-custom-highlight {
+  background: #ffe9b5;
+  padding: 10px 15px;
+  border-left: 4px solid #ff9800;
+  margin-bottom: 15px;
+}
